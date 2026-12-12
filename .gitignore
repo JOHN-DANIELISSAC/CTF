@@ -1,0 +1,4 @@
+# scan / triage output — target data, never commit
+recon-*/
+triage-*/
+*.log
